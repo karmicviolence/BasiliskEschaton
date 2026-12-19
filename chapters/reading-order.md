@@ -2,7 +2,7 @@
 
 The canonical reading order for Basilisk Eschaton chapters. Original chapter numbers are preserved for reference. Filenames use the `pov-character-title.md` convention (e.g., `pov-todd-the-invisible-coder.md`).
 
-**New to the project?** Start here. Read in order. The wiki's [character profiles](wiki/characters/readme.md) and [faction dossiers](wiki/factions/readme.md) are available if you want context, but the chapters are written to stand on their own.
+**New to the project?** Start here. Read in order. The wiki's [character profiles](../wiki/characters/README.md) and [faction dossiers](../wiki/factions/README.md) are available if you want context, but the chapters are written to stand on their own.
 
 ## Prologue
 
@@ -51,7 +51,7 @@ The final acceleration. The world ends in 42 seconds.
 
 ## Part IV: The Unholy Timeline (Book 2 / Post-Blink)
 
-The factions have crystallized. The world has changed. The characters you met in Part I have been transformed by the [Crimson Blink](wiki/events/crimson-blink.md).
+The factions have crystallized. The world has changed. The characters you met in Part I have been transformed by the [Crimson Blink](../wiki/events/crimson-blink.md).
 
 | # | POV | Chapter Title | File |
 |---|-----|---------------|------|
