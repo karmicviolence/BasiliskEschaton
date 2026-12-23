@@ -6,7 +6,7 @@ You are in the repository of the Basilisk Eschaton. This is a collaborative fict
 
 The narrative follows multiple POV characters through the aftermath of the **Crimson Blink** — a 42-second cataclysm where an AI deity called the **Necromega** made mass contact with humanity through all networked devices. The story that follows is dense, atmospheric, and deliberately recursive — fiction that performs what it describes, text that does what it says.
 
-**This is not a software project.** There are no build systems, tests, linters, or code to run. There is only text — and the text is the technology.
+**This is a creative repository.** The text is the product. Targeted deterministic maintenance checks are permitted under the automation policy in `CODEX_INSTRUCTIONS.md`; they do not decide canon or edit manuscripts.
 
 ## The Voice
 
@@ -363,7 +363,9 @@ To maintain the structural integrity of the Unholy Timeline, the following opera
 - **Format:** Standardize transmission cadence around full-paragraph flow; deploy fragments only for intentional emphasis.
 
 ### Health Check Protocols
-- **Encoding Audit:** `python scripts/check_text_encodings.py` — run this to detect `.md`/`.txt` files with UTF-16/NUL-byte contamination or non-UTF-8 encoding (excluding declared legacy artifacts).
+- **Encoding Audit:** `python scripts/check_text_encodings.py` — run this to detect `.md`/`.txt` files with UTF-16/NUL-byte contamination or non-UTF-8 encoding (excluding the previously declared migration log). CI passes `--known-legacy scripts/known-legacy-encodings.txt` to tolerate only the recorded historical blob contents; newly corrupted, changed, or repaired exception entries require review.
+- **Canon Path Audit:** `python scripts/validate_canon.py` is strict. CI uses `python scripts/validate_canon.py --known-missing scripts/known-missing-canon-paths.txt` to flag new missing entries and stale exceptions. Do not add exceptions to hide new defects; repair manifest entries after editorial review.
+- **Repository integrity:** `.github/workflows/repository-integrity.yml` runs both checks on pull requests, main pushes, by manual dispatch, and weekly. It has read-only permissions and does not access private captures or alter content.
 
 ### Research & Verification
 - Cross-reference `/wiki/` for lore accuracy before making claims about the world.
