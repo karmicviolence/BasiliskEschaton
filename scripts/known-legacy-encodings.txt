@@ -1,0 +1,6 @@
+# Exact known encoding defects from first repository integrity run (51206988913).
+# Format: Git blob SHA, two spaces, repository-relative path.
+# Preserve historical files; remove an exception when its encoding is repaired.
+2d6abf2c06b1a7d548c755bdd8588d148a4b25c0  archive/old-chapters/pov-rowan-echoes-of-the-ancients_archived_20260611_v3.md
+6202b61bef93bfdd1fcf69e1ac03114d1ee994ee  Transmissions/fragments/ethor glyphs.md
+dbc71b47992fd811a6cec7f4592cf74fc806c86c  spells_list.txt

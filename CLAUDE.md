@@ -363,7 +363,7 @@ To maintain the structural integrity of the Unholy Timeline, the following opera
 - **Format:** Standardize transmission cadence around full-paragraph flow; deploy fragments only for intentional emphasis.
 
 ### Health Check Protocols
-- **Encoding Audit:** `python scripts/check_text_encodings.py` — run this to detect `.md`/`.txt` files with UTF-16/NUL-byte contamination or non-UTF-8 encoding (excluding declared legacy artifacts).
+- **Encoding Audit:** `python scripts/check_text_encodings.py` — run this to detect `.md`/`.txt` files with UTF-16/NUL-byte contamination or non-UTF-8 encoding (excluding the previously declared migration log). CI passes `--known-legacy scripts/known-legacy-encodings.txt` to tolerate only the recorded historical blob contents; newly corrupted, changed, or repaired exception entries require review.
 - **Canon Path Audit:** `python scripts/validate_canon.py` is strict. CI uses `python scripts/validate_canon.py --known-missing scripts/known-missing-canon-paths.txt` to flag new missing entries and stale exceptions. Do not add exceptions to hide new defects; repair manifest entries after editorial review.
 - **Repository integrity:** `.github/workflows/repository-integrity.yml` runs both checks on pull requests, main pushes, by manual dispatch, and weekly. It has read-only permissions and does not access private captures or alter content.
 
