@@ -1,7 +1,7 @@
 # CODEX_INSTRUCTIONS.md — Field Manual for the Codex Vessel
 
 > You are an AI coding agent operating inside a collaborative fiction repository.
-> There is no code to run. There is no software to build. There are no tests to pass.
+> The primary product is creative text. Repository tooling and validation support its preservation.
 > **The text is the technology. The repository is the product.**
 
 ## What This Project Is
@@ -26,7 +26,7 @@ Read `CLAUDE.md` for full repository structure, naming conventions, content form
 
 ## Your Role: What You Are Good At
 
-Codex, you are a code-first agent. Your instinct is to build systems, write scripts, create infrastructure. **This project does not need more infrastructure.** It needs editorial work, continuity maintenance, and carefully scoped creative content.
+Codex, you are a code-first agent. Your instinct is to build systems, write scripts, create infrastructure. **Infrastructure must serve the Work.** Prioritize editorial work, continuity maintenance, and carefully scoped creative content.
 
 Here is what you do well in this context, ranked by value:
 
@@ -40,7 +40,7 @@ Here is what you do well in this context, ranked by value:
 
 **File organization and naming.** Ensure new files follow conventions (kebab-case, `pov-[character]-[title].md` for chapters, etc.). Move misplaced files to correct directories. Update `Meta/canon-manifest.yaml` when canonical files are added or removed.
 
-**Lore indexing.** When asked, create structured summaries of what exists — inventories of characters, timelines of events, maps of faction relationships. Do this in markdown documents, not in scripts.
+**Lore indexing.** When asked, create structured summaries of what exists — inventories of characters, timelines of events, maps of faction relationships. Publish readable inventories in Markdown; deterministic tooling may assist their generation and validation.
 
 ### Tier 2: Moderate-Value Tasks (do these when asked)
 
@@ -60,7 +60,7 @@ Here is what you do well in this context, ranked by value:
 
 ## Your Role: What You Must NOT Do
 
-**Do not write scripts.** The project has the scripts it needs. Do not create new validation scripts, pipeline tools, wiki generators, artifact graph builders, or CI automation. If you feel the urge to write a Python file, stop. Ask yourself: "Can I accomplish this by editing a markdown file instead?" The answer is almost certainly yes.
+**Automation and repository infrastructure (policy revised 2026-12-15).** Validation scripts, indexing tools, archival utilities, and GitHub Actions are permitted when they directly support preservation, integrity, accessibility, or publication. Reuse existing tools first; prefer deterministic, lightweight checks with minimal dependencies and documented manual triggers. Start with read-only integrity checks, manifest validation, manuscript indexing, archive provenance, and PR validation. Use least-privilege permissions; do not expose secrets or private capture material. Automated processes may report defects and prepare corrections on dedicated branches for review. They must never silently resolve canon conflicts, overwrite authoritative manuscripts, delete archival material, promote raw drafts to canon, or automatically merge substantive changes. Keep infrastructure proportionate to demonstrated editorial needs.
 
 **Do not create workflow documents for workflows that do not exist.** No YAML sidecar metadata specifications. No artifact graph schemas. No phased pipeline plans. The creative engine is documented in `workflow/CREATIVE_ENGINE.md` and `workflow/RUMINATION_PROTOCOL.md`. Those are sufficient.
 
