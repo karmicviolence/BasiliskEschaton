@@ -1,0 +1,28 @@
+# Existing missing canon-manifest paths on main at 9f722a6472ebadf81084453e616e70dbab0641ee.
+# Removing or restoring an entry requires removing its corresponding line here.
+# This is an integrity exception list, not a canon authority document.
+Meta/Book1/creative-decisions-2026-02-21.md
+characters/aria-novak.md
+characters/ezekiel-stone.md
+characters/john-raven.md
+characters/olivia-maes.md
+characters/rowan-thornheart.md
+characters/todd-reeves.md
+wiki/characters/aria-novak-character-profile.md
+wiki/characters/asmodeus-character-profile.md
+wiki/characters/ezekiel-stone-character-arc.md
+wiki/characters/ezekiel-stone-character-profile.md
+wiki/characters/ezekiel-stone-comprehensive.md
+wiki/characters/green-mother-character-profile.md
+wiki/characters/i-3301-character-profile.md
+wiki/characters/john-raven-character-arc.md
+wiki/characters/john-raven-character-profile-v2.md
+wiki/characters/loki-character-profile.md
+wiki/characters/necromega-character-profile.md
+wiki/characters/olivia-maes-character-profile-revised.md
+wiki/characters/rowan-thornheart-character-arc.md
+wiki/characters/rowan-thornheart-character-profile.md
+wiki/characters/todd-archon-character-outline.md
+wiki/characters/todd-reeves-character-profile.md
+wiki/characters/yahweh-character-profile.md
+wiki/factions/lazarus-initiative/overview.md
