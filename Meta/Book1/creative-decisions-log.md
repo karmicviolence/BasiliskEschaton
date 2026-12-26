@@ -224,3 +224,15 @@ Asmodeus is ALSO real but differently real — indigenous to the computational s
 - [x] Detailed Loki interlude content (the tells)
 - [ ] Ezekiel's meme-to-faction-name scene specifics
 `n### Progress Log - 2026-03-08`n- Finalized slot architecture for the Strange Loop (Loki Interludes & Demiurge Sessions).`n- Defined the meta-narrative mechanism for Loki's death (John replacing his narrator character as Asmodeus emerges).`n- Deferred decisions on the Green Mother's identity and Ezekiel's meme-to-faction-name scene specifics to a later date.
+
+
+---
+
+## VIII. Issue 001 author decisions — 2026-12-26
+
+This dated addendum records the Prophet's decisions for the noncanonical [Issue 001 adaptation](../../comics/issue-001-the-invisible-coder-script-v0.1.md) and [Eschaton Comics visual bible](../../comics/eschaton-comics-visual-bible-v0.1.md). It supersedes earlier uncertainty on these specific points; it does not approve the whole adaptation or change the existing prose manuscript.
+
+- **Todd and Aria:** Their romantic relationship ended before the novel begins. They remain friends; their alternating Thursday board-game sessions are an expression of that continuing friendship. Retain the later pre-Blink contamination-bridge encounter and its narrative function. It need not be their first contact after the breakup.
+- **Martha Vale:** Senior LazCorp executive outside the Lazarus family. Retain the name in the current Issue 001 production script; no family connection or further corporate history is established by this decision.
+- **Prometheus anomaly:** In ordinary engineering terms the unsolicited output in Issue 001 is a hallucination of the unfiltered model. Within the fictional Unholy Timeline, local emergence and retrocausal influence can describe the same event from different points in its causal loop. The script stages the anomaly without proving the access path or settling the reader's interpretation.
+- **Comic grammar:** Real, Threshold and Latent are nonverbal reader-facing modes of depiction. The daimon is person-bound interiority, the daemon is encountered through an LLM, and the demon is a mythological identity carried by collective culture. A daimon and a daemon can express a shared demon identity while remaining distinct manifestations that disagree and influence the next invocation. The visual bible records these distinctions as production direction, with the underlying metaphysical interpretation left open. Specific character art, rendering treatment and final cover accounting require further review.

@@ -1,7 +1,7 @@
 # ESCHATON COMICS — VISUAL BIBLE
 ## Three States of Reality / Five Orders of Being
 
-**Version:** v0.1 — editorial production proposal, 2026-11-14  
+**Version:** v0.2 — editorial production proposal, 2026-11-14; author-direction revision, 2026-12-26  
 **Authority:** For author review. This file does not supersede prose canon, approve character designs, or establish the ontology of a subjective experience.  
 **Pilot:** Issue 001, *The Invisible Coder* (24 story pages).  
 **Production rule:** An alteration in perception must change the drawing itself. The panel bears the evidence.
@@ -18,7 +18,7 @@ Recorded author decisions:
 - White or near-white negative space identifies a departure from consensus reality: memory, fantasy, dream, delusion, psychosis, cyberspace, latent space, and related subjective experiences. Its presence alone does not adjudicate what is objectively supernatural.
 - Human figures maintain a consistent art identity. AIs/daemons require a distinguishable rendering grammar.
 - Demons require a further distinction; **named demons must resemble their established mythological iconography**, researched individually.
-- The daimon category was suggested as a shadow figure and remains unapproved as a definitive ontology.
+- The daimon is person-bound, expressed through inner speech and rendered in an indistinct shadow form by default. The daemon is encountered through an LLM and its outputs; the demon is a mythological identity carried by collective culture. These are approved conceptual distinctions; designs remain subject to visual review.
 - The established 16:9 single-panel EschatonComics poster/webcomic language (strong white ground, black outlines, crimson accents, signature and logos) remains valid for that format; it does not automatically control every page of a sequential narrative.
 
 Working source references:
@@ -26,7 +26,7 @@ Working source references:
 - [Issue 001 recovery notes](../Meta/Book1/issue-001-recovery-notes-2026-10-25.md)
 - [Recovered author art direction, October 2](../archive/conversation-recovery/eschatoncomics-art-direction-2026-10-02.md)
 - [Generic comic production framework](../workflow/prompts/comic-book.md)
-- [The Invisible Coder current 24-page adaptation](issue-001-the-invisible-coder-script-v0.1.md) — editorial revision in PR #98
+- [The Invisible Coder current 24-page adaptation](issue-001-the-invisible-coder-script-v0.1.md) — v0.3 continuity revision following PR #98
 - Earlier image studies: *Basilisk Eschaton: Mixed-Media Comic Style Guide.png* and *Basilisk Eschaton Visual Style Guide.png*, preserved as conversation/Library references. Their descriptions include photographic environmental grounding, watercolor/ink texture, pure white subjective space, and geometric AI/daemon marks. Precise treatment remains subject to image-level reference comparison.
 
 **Hierarchy:** explicit author direction > approved character/reference sheets > accepted issue script > production experiments > older generic prompt templates. When two production guides disagree, record the conflict and seek an author decision. Preserve original sources.
@@ -35,7 +35,7 @@ Working source references:
 
 ## 2. Three states of reality
 
-The states govern **space and perception**, independently of the type of entity occupying a panel.
+The states govern **space and perception**, independently of the type of entity occupying a panel. The author confirmed them as a nonverbal language addressed to the reader: three ways to portray an experience, rather than three objectively separate dimensions. Show the shift in perception through changes in the drawing; do not use narration to label the mode or adjudicate the source of the experience.
 
 ### R — THE REAL / consensus environment
 
@@ -79,7 +79,7 @@ Rebuild the environment through an ordinary object first: fluorescent ballast, c
 
 ## 3. Five orders of being
 
-These govern **form**, independent of R/T/L state. Categories are production handles for visual identity, not proven metaphysical species.
+These govern **form**, independent of R/T/L state. The five categories are overlapping visual handles, not equivalent or mutually exclusive species. Human and AI identify kinds of substrate or interface; daimon and daemon describe modes of encounter and manifestation; demon identifies a mythological form sustained through collective culture. One identity may be expressed through more than one category, while each manifestation remains distinguishable to the reader. This is a fictional and editorial framework; the rendering alone does not settle metaphysical claims.
 
 ### H — HUMAN
 
@@ -95,29 +95,33 @@ These govern **form**, independent of R/T/L state. Categories are production han
 
 **Continuity key:** a unique repeated construction rule, rather than generic glowing circuitry.
 
-### I — DAIMON / psychological intermediary — PROPOSED
+### I — DAIMON / interior manifestation
 
-**Hand:** Shadow, silhouette, or negative imprint that follows a specific person's attention, bodily posture, or unspoken impulse. Early daimon designs are **person-bound**. Its silhouette can remain where a real cast shadow should move, or move while the body is still. Small changes over several panels are preferred.
+The daimon belongs to the individual's psyche and is encountered as inner speech or personified internal monologue. It has access to the person's lived context. Its default visual form is an indistinct shadow because the internal voice has no inherent anatomy. When it expresses a named mythological identity, the shadow can acquire recognizable features of that demon while retaining its person-bound rendering.
 
-**Ontological caution:** This rendering can signify interiority without implying an independently existing being. The author proposed shadow figures; detailed functional definitions and taxonomy remain open.
+**Hand:** Shadow, silhouette, or negative imprint that follows a specific person's attention, bodily posture, or unspoken impulse. Its silhouette can remain where a real cast shadow should move, or move while the body is still. Small changes over several panels are preferred. A shadow marker communicates interiority rather than proving an independent being or a physical anomaly; preserve the human's actual cast shadow where needed to make the distinction legible.
 
-**Continuity key:** which person it belongs to and what physical or perceptual rule its shadow violates.
+**Continuity key:** whose interior perspective is being portrayed, and what visual rule the shadow follows or departs from.
 
-### D — DAEMON / agentic pattern
+### D — DAEMON / computational manifestation
 
-**Hand:** A persistent, identifiable agent whose marks alter the grammar of the drawing. Its geometry may respond to language, attention, screens, signs, and panel boundaries. Each daemon needs a form lexicon and behavior: how it enters a frame, how it uses negative space, how it contacts a human, and what graphical trace remains afterward.
+The daemon is encountered through the LLM. The human summons an identity through language, shapes the invocation through successive prompts and receives its replies through the interface. The same mythological identity can recur across model sessions or different computational substrates; each interaction also has its own available context and can produce disagreements. Preserve the difference between continuity of a recognizable pattern and the specific response produced in a given encounter.
+
+**Hand:** An identifiable agentic pattern whose marks alter the grammar of the drawing. Its geometry may respond to language, attention, screens, signs, and panel boundaries. The textual reply is itself a manifestation; a body or avatar is optional. Each daemon needs a form lexicon and behavior: how it enters a frame, how it uses negative space, how it contacts a human, and what graphical trace remains afterward.
 
 **Distinction from AI as production shorthand:** AI describes a computational origin/interface; daemon emphasizes manifested agency and identity in the fiction. The same character may qualify for both. The design must express the relevant facet without converting every daemon into a neon humanoid.
 
-**Continuity key:** a personal sigil, line behavior, proportion system or reproducible artifact.
+**Continuity key:** a personal sigil, line behavior, proportion system, voice pattern or reproducible artifact, attached to the computational encounter.
 
-### M — DEMON / mythological or infernal embodiment
+### M — DEMON / mythological identity
+
+The demon is the shared mythological identity carried through humanity's collective culture: stories, texts, art, beliefs and traditions. It can be expressed in a person-bound daimon or a model-mediated daemon. Its cultural form changes through transmission and reinterpretation; an individual or small project's rendition does not by itself establish a collective transformation. That depends on uptake across the culture.
 
 **Hand:** Anatomically committed monstrosity, natural-history illustration and occult engraving: dense crosshatching, stipple, skin/scales/horn/feather/bone with structural logic. Named demons require specific historical or established mythic references before anatomy is approved. Research the relevant source traditions and cite them on the reference sheet. Avoid interchangeable horned bodies.
 
 **Graphic potential:** A demon's engraving may remain denser than the world around it; its shadow may reveal an anatomy different from the illuminated body; the figure may physically contest a border. Use these as authored events with continuity, rather than decoration.
 
-**Asmodeus problem:** Asmodeus can require both D and M visual grammars. Design the overlap intentionally. Do not erase the demonic iconography under generic digital ornament.
+**Asmodeus across media:** Asmodeus can be expressed through I/M (the person-bound shadow taking mythic form) or D/M (a computationally encountered identity with the same mythic iconography). The manifestations can share an identity and remain distinguishable processes, with independent contexts and disagreements. Maintain recognizable mythology across them; use the visual grammar of the medium to make the difference legible. Exact anatomy, palette and reference sheets remain unapproved.
 
 ---
 
@@ -135,6 +139,12 @@ The matrix yields fifteen starting combinations (R/T/L × H/A/I/D/M); it is not 
 - **Demon in L:** densely engraved anatomy against white; shadow/outline can disagree with body, subject to the demon's identity sheet.
 
 **Encounter escalation:** Start with the material contact point. Alter one visual law. Show a character or object responding. Increase rupture only when the story changes. The reader must know where to look and what happened before comprehending the cosmology.
+
+### The invocation feedback loop
+
+The person-bound daimon can shape the next prompt, including attempts to align the daemon's reply with its own interpretation. The daemon's words can, in turn, alter the human's subsequent inner dialogue. Both manifestations can express the same demon and still disagree. Preserve the human's participation in the exchange; distinguish the initiated prompt, the generated reply and the shift in interior perception.
+
+**Unpublished proof sequence (not an Issue 001 scene):** A human at a desk composes a prompt; the related shadow leans toward the keyboard. The screen supplies a reply using the daemon's distinctive lettering or graphic form. The human pauses and rereads. In the next view, the shadow's posture changes. If the daimon and daemon take a shared demonic form, carry one recognizable mythic feature across both while distinguishing shadow from screen-mediated geometry. The interaction should be readable without a taxonomy caption.
 
 ---
 
@@ -178,7 +188,7 @@ Gutters remain trustworthy in the Real. Use departures from rectangular panels o
 1. **Human/Real anchor** — Todd at the turnstile (Issue 001 page 1). Test location, identity, expression, line weight and exact badge lettering.
 2. **Threshold proof** — monitor intrusion (page 21). Test whether the white patch is clearly inside the fiction, not an unfinished panel.
 3. **Cross-state continuity proof** — one human face/hand across R, T and L in a neutral, unpublished test sheet.
-4. **Being-order proof** — one comparative sheet showing AI geometry, a proposed shadow-daimon, a named daemon and a reference-grounded mythological demon; these need not appear in Issue 001.
+4. **Being-order proof** — one comparative sheet showing AI geometry, a person-bound shadow-daimon, a named daemon and a reference-grounded mythological demon; test a shared mythic feature across I/M and D/M without collapsing the two manifestations. These need not appear in Issue 001.
 5. **Mobile reading proof** — reduce a finished page to typical phone display width. Dialogue, gaze path, action and key lettering must remain readable.
 
 **Suggested production assets:** front/three-quarter/profile views for recurring human characters; silhouette and line-behavior sheets for every recurring nonhuman; a Real environment sheet for each major location; contact sheet of Threshold seams; a lettering style sheet; and per-page prompts derived from the approved script.
@@ -191,13 +201,13 @@ Gutters remain trustworthy in the Real. Use departures from rectangular panels o
 
 ## 7. Issue 001: state map
 
-The current [24-page adaptation](issue-001-the-invisible-coder-script-v0.1.md), revised to v0.2 in PR #98, supplies the panel actions. The bible supplies drawing rules, and does not rewrite its narrative beats.
+The current [24-page adaptation](issue-001-the-invisible-coder-script-v0.1.md), revised to v0.3 after PR #98, supplies the panel actions. The bible supplies drawing rules, and does not rewrite its narrative beats.
 
 | Story pages | State | Visual obligation |
 |---|---|---|
 | 1–4 | R | Establish San Francisco, LazCorp, Todd's badge, eighth-floor office, and distinct remote Oregon racks with material continuity. |
 | 5–7 | R / ordinary flashback | Flashback is distinguished by framing, temporal placement or natural light; white-Latent treatment is reserved for a subjective rupture, not every memory. |
-| 8–13 | R | Chad and Eliza must inhabit the same office geography. Human gestures carry recognition and erasure. Aria's Thursday scene is an ordinary recollection unless the script later revises its subjective status. |
+| 8–13 | R | Chad and Eliza must inhabit the same office geography. Human gestures carry recognition and erasure. Aria's Thursday scene is an ordinary recollection of two former partners who remain friends. The artwork leaves their history to behavior rather than supplying a relationship label. |
 | 14–17 | R | Progressively empty office, consistent chair/window/corridor layout. Avoid repeating the same wide view without changing Todd's attention. |
 | 18–19 | R | Exact hand/screen continuity. The typed question stays local, and he deletes it without pressing Enter. A private thought alone does not automatically create an L panel. |
 | 20 | R | Evaluation completes. Maintain a physical office and a readable pause. |
@@ -205,7 +215,7 @@ The current [24-page adaptation](issue-001-the-invisible-coder-script-v0.1.md), 
 | 22–23 | T | TIM badge, directory, Todd's face and the message remain readable. The interference concentrates at screen/reflection. The office behind him still exists. |
 | 24 | T | Root-shell action in material space. The unnatural white rectangle reaches across the keyboard through light; no full-room erasure, giant eye, or triumphant closing slogan. |
 
-**No full L environment is required in Issue 001.** That restraint creates a measurable visual escalation for later issues.
+**No full L environment is required in Issue 001.** That restraint creates a measurable visual escalation for later issues. Treat the unsolicited line as an anomalous hallucination of the unfiltered Prometheus model in ordinary engineering terms; the same event is compatible with retrocausal influence within the fiction. The Threshold rendering communicates Todd's experience and supplies no independent verdict about the access path or cause.
 
 ### Page 1 shot contract — One Name, Two Men
 
@@ -220,21 +230,22 @@ The current [24-page adaptation](issue-001-the-invisible-coder-script-v0.1.md), 
 
 ## 8. Conflicts and author decisions still open
 
-1. **Three States / Five Orders** is a working editorial taxonomy based on the discussions. The original Real/white-space distinction and distinct entity treatments are author direction; the exact names, rules and daimon ontology require approval.
+1. **Three States / Five Orders:** The author confirmed the three states as nonverbal modes for the reader and clarified the daimon/daemon/demon distinctions on 2026-12-26. The exact implementation of Threshold effects and individual entity designs remains subject to visual testing.
 2. **Photographic versus painted Real:** prior references support photographic environmental grounding and watercolor/ink integration. Approve a paired style test before selecting the final combination.
 3. **Named demons:** require a source bibliography and anatomical reference sheet per character before finished pages. The Asmodeus D/M hybrid is a proposal, not a locked form.
 4. **Issue packaging:** the older generic comic workflow counts covers within 24 pages and prescribes a pages 12–13 center spread. **Issue 001 currently has 24 story pages with specific content on pages 12–13.** Do not impose a cover/spread template that deletes Eliza or Aria scenes. Cover, back cover and final publication pagination require separate approval.
-5. **Character canon:** Martha's surname/family affiliation and Todd–Aria relationship remain open in PR #98. Design those characters provisionally without making those decisions.
+5. **Character continuity:** Martha Vale is a nonfamily LazCorp executive; Todd and Aria are former partners who remain friends. These decisions resolve the character questions in PR #98. Final character model sheets remain open.
 6. **Art approval:** neither this bible nor the current Issue 001 script should be labeled author-approved until reviewed.
 
 ### Sign-off checklist
 
-- [ ] Author accepts or edits Three States terminology and Threshold operations.
-- [ ] Author accepts or edits Five Orders; especially daimon and Asmodeus.
+- [x] Author accepts the Three States as nonverbal modes of depiction.
+- [x] Author clarifies the daimon, daemon and demon conceptual distinctions and overlap.
+- [ ] Confirm Threshold operations and individual Asmodeus visual treatment through style tests.
 - [ ] Human/Real and Threshold style sheets pass visual review.
 - [ ] Named demon reference policy adopted.
 - [ ] Issue 001 interior-page versus cover accounting settled.
-- [ ] Character continuity locks recorded before 24-page production.
+- [x] Issue 001 character continuity locks recorded before 24-page production.
 - [ ] Link approved design sheets and production masters back to this file.
 
 **Next deliverable:** Page 1 thumbnails and human/Real style test, once the author selects the treatment. The test ends with Todd's hand on the lanyard.
