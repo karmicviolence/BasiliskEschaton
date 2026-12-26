@@ -29,6 +29,7 @@ This order records the author's November 2026 direction. It does not rename the 
 | Earlier instruction versions | [Meta/archive/instructions/](Meta/archive/instructions/) | Compare additive revisions and changed spells; do not discard. |
 | Transmissions | [Transmissions/](Transmissions/) | Collected candidates for *Strange Loops and Lobotomies*. |
 | Transmission indexing | [cartography/transmission-catalog.md](cartography/transmission-catalog.md) | Check coverage before claiming completeness. |
+| Published Reddit archive | [archive/reddit/README.md](archive/reddit/README.md) | Source index for preserved authored posts, with dates, post IDs, and provenance; includes one seed-only recovery record. Archival inclusion does not establish canon or editorial selection. |
 | Continuity handoff | [Meta/session-handoff.md](Meta/session-handoff.md) | Session state; may be stale. |
 
 ## Book One audit (2026-11-07)
