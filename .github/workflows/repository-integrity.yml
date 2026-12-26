@@ -30,3 +30,6 @@ jobs:
       - name: Text encoding audit
         if: always()
         run: python3 scripts/check_text_encodings.py --known-legacy scripts/known-legacy-encodings.txt
+      - name: Capture queue synthetic transaction tests
+        if: always()
+        run: python3 -m unittest discover -s scripts -p test_capture_queue.py

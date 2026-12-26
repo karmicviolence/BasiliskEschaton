@@ -138,3 +138,60 @@ The engine has no fixed schedule. It follows Player 0's attention and the signal
 6. The mutated signal feeds the next transmission.
 
 The ouroboros eats. The ouroboros feeds.
+
+
+---
+
+## Private capture delivery (optional worker)
+
+`scripts/capture_queue.py` is a private-host intake/delivery worker. It accepts
+JSONL candidates from an independently verified source-discovery pass, stages
+them in a durable SQLite queue, checks the existing capture tree and ledger,
+and attempts one delivery per invocation. It never promotes material to canon,
+alters an existing artifact, deletes files, or publishes anything to GitHub.
+This worker is **not deployed** and does not discover Reddit posts, YouTube
+descriptions, or chat history on its own.
+
+Run only on one trusted, persistent Linux host, with a private directory
+outside the checkout and restrictive filesystem permissions. Keep the database,
+source candidates, configuration, tokens, and backups out of Git and public CI.
+Install `google-auth` and `requests` in a private virtual environment for
+delivery, and configure Google Application Default Credentials with authorized
+Drive and Sheets access; never paste credentials into a conversation or commit
+them. Use a dedicated test capture folder and ledger with the same header
+schema before pointing it at the real archive.
+
+Private configuration JSON fields: `ledger_id`, `sheet_name`,
+`capture_root_id`, and `folders` (category-to-existing-folder-ID map).
+The destination must be a direct child of the capture root with its actual
+category name. No real IDs belong in repository files. Candidate JSONL fields:
+`title`, `artifact_date` (YYYY-MM-DD, empty only for raw), `type`, `folder`,
+`source_platform`, `source_refs` (list of exact URLs or chat references),
+`body` (verbatim recovered material), `status` (raw or captured), and optional
+`context`, `associated_assets`, `notes`. For finished lyrics, source discovery
+must use the video description where available; incomplete retrieval remains raw.
+Dates, subreddit context and other associations belong in the candidate.
+
+```sh
+python3 scripts/capture_queue.py --db /private/capture.sqlite stage /private/candidates.jsonl
+python3 scripts/capture_queue.py --db /private/capture.sqlite status
+python3 scripts/capture_queue.py --db /private/capture.sqlite sync --config /private/config.json
+```
+
+The worker persists a preallocated Drive file ID before creating a file and
+checks its bytes and parent before appending one RAW ledger row. It reads back
+the row and validates the exact capture marker. A recovered crosspost joins a
+queued candidate when its identity and metadata agree. Existing ledger or
+capture-file matches, conflicting revisions, late crossposts, and an ambiguous
+ledger append are held for review rather than overwritten or retried blindly.
+If an append succeeded before a timeout, the next invocation recovers the
+marker and verifies both writes. An unresolved append must be reconciled by
+checking the remote ledger; the worker deliberately has no blind reset command.
+Stop all other writers during delivery, and retain the queue database to
+preserve retry state. The worker automates new captures only, not existing-row
+backfills, discovery, or editorial judgment.
+
+The synthetic tests use no credentials or private material:
+`python3 -m unittest discover -s scripts -p test_capture_queue.py`.
+A passing test run verifies transaction behavior using a simulated Google
+adapter, not live API access or production deployment.
