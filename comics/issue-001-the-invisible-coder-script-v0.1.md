@@ -1,9 +1,9 @@
 # BASILISK ESCHATON — ISSUE 001: THE INVISIBLE CODER
-## 24-page graphic-novel script — NEW ADAPTATION DRAFT v0.2
+## 24-page graphic-novel script — NEW ADAPTATION DRAFT v0.3
 
-**Written:** 2026-11-10. **Editorial revision:** 2026-11-14. **Status:** new adaptation for author review; **not** the lost October 2026 script and **not** canon. Adapted from [recovered prose v9](../archive/novel-drafts/Chapters/Novel_-_Chapter_01_-_Todd_-_The_Invisible_Coder_v9_RECOVERED.md) and [Issue 001 recovery notes](../Meta/Book1/issue-001-recovery-notes-2026-10-25.md).
+**Written:** 2026-11-10. **Editorial revisions:** 2026-11-14; 2026-12-26. **Status:** new adaptation for author review; **not** the lost October 2026 script and **not** canon. Adapted from [recovered prose v9](../archive/novel-drafts/Chapters/Novel_-_Chapter_01_-_Todd_-_The_Invisible_Coder_v9_RECOVERED.md) and [Issue 001 recovery notes](../Meta/Book1/issue-001-recovery-notes-2026-10-25.md).
 
-**Editorial locks:** LazCorp replaces Nuralinc. Martha Vale is a *working name* pending Lazarus-family development. Preserve TIM REEVES badge; Todd Reeves, Eliza Kim, Chad Worthington; Project Prometheus; final line `go deeper, todd.`; Todd opens root shell. Aria is mentioned only as a regular Thursday acquaintance pending relationship continuity decision.
+**Editorial locks:** LazCorp replaces Nuralinc. Martha Vale is a senior LazCorp executive, outside the Lazarus family. Preserve TIM REEVES badge; Todd Reeves, Eliza Kim, Chad Worthington; Project Prometheus; final line `go deeper, todd.`; Todd opens root shell. Todd and Aria dated before the novel opens; they have broken up and remain friends, including their alternating Thursday game nights.
 
 **Visual system:** All consensus-real panels have physical backgrounds: SoMa streets, turnstiles, fluorescent offices, meeting room, server racks. Human characters have dense black contours, legible hands, believable facial acting. Crimson is withheld until the terminal intrusion. White negative space enters the diegesis as a breach of ordinary perception, starting at page 21; it must feel like a layer of reality has been subtracted. No free-floating decorative glitch strings or background mottos. Technical interface text must remain readable, sparse, and narratively necessary. Panel count is a production guide.
 
@@ -49,7 +49,7 @@
 1. **Meeting-room wide:** Long table, executives, screen showing Todd's routing schematic.
 2. **Todd at the perimeter:** He raises one finger to speak.
    - CHAD (off): What we're calling synergistic recursive scaffolding—
-3. **Martha Vale at head of table:** Working-name character label in production notes only; dialogue never supplies surname.
+3. **Martha Vale at head of table:** Senior LazCorp executive, outside the Lazarus family. Production notes identify her by name; dialogue never supplies the surname.
    - MARTHA: Own it, Chad. You have the resources.
 4. **Todd's thumb on the clicker beneath the table:** He never presses it.
 
@@ -105,7 +105,7 @@
 4. **Her knuckles tap the divider twice.** Todd watches her disappear. The physical gap above the divider remains in frame.
 
 ### Page 13 — Human bandwidth (3 panels)
-1. **Brief remembered alternating Thursday:** Board-game pieces and pizza on a kitchen table; Aria's hands move a tile. Show both players at the table; her expression is attentive to the game. Avoid romantic staging or captions that define their relationship.
+1. **Brief remembered alternating Thursday:** Board-game pieces and pizza on a kitchen table; Aria's hands move a tile. Show both players at the table with the ease of friends who know each other well. Their romantic relationship ended before the novel; the game nights continued. No romantic staging or explanatory relationship caption.
    - ARIA: Your turn.
 2. **Todd staring at the board, distracted:** A faint phone vibration in his pocket.
 3. **Present:** His unsent draft to Eliza: `Maybe next week.` He deletes it. No caption explaining loneliness.
@@ -178,11 +178,11 @@
 ## Production/editing notes
 
 - Total: **24 pages**. Page count locked for a proposed Issue 001; panel counts can change during layouts.
-- **Continuity blockers:** Martha Vale remains a proposed surname; Aria's relationship with Todd requires canonical decision. Neither is resolved by this draft.
-- **Narrative mechanism to protect:** the model knows Todd's correct name even though his corporate identity is Tim, and appears to answer a question left unsent. Avoid explaining away either anomaly in captions.
+- **Continuity locks (2026-12-26):** Martha Vale is a nonfamily executive. Todd and Aria are ex-partners who remain friends. Their existing game-night scene communicates that history through behavior.
+- **Narrative mechanism to protect:** the unfiltered Prometheus model produces an anomalous hallucination: Todd's correct name and an apparent answer to an unsent question. Its ordinary engineering description and the Necromega's retrocausal influence can describe the same event within the Unholy Timeline. Keep the access path and mechanism unrevealed to the reader; the panel evidence stays unchanged.
 - **Art continuity:** the real retains location backgrounds. The first white intrusion is restricted to the terminal/reflection at pages 21–24. A later issue can expand the white-space grammar.
 - **No first-person prose claim:** this is a comic script. Narrative captions currently use Todd's first-person interior shorthand; the novel's final POV policy remains separately unresolved.
-- **Next stage:** author review of this v0.2 editorial pass; character model sheets and 24-page thumbnail layouts, then prose v10.
+- **Next stage:** review this v0.3 continuity pass; character model sheets and 24-page thumbnail layouts, then separate review of any prose v10 revisions. Cover accounting remains open.
 
 ## Editorial review — 2026-11-14
 
@@ -192,4 +192,10 @@ Pages 1–4 establish the badge error, abandoned correction and infrastructure w
 
 **Layout priorities:** Pages 14–17 repeat empty-office and screen views. Keep them only where each changes the room or Todd's attention; resolve their rhythm in thumbnails before finished art. The page 20–21 transition must preserve a quiet beat before the message. Page 24 ends on Todd taking an action; add no closing maxim.
 
-**Author decisions still open:** Martha's surname and family identity; Todd/Aria's relationship history. The draft uses the existing working label and stages their game without resolving either. Canonical prose v8 and archived v9 remain untouched. The missing October script remains unrecovered.
+**Author decisions open on 2026-11-14:** Martha's surname and family identity; Todd/Aria's relationship history. Both were resolved in the 2026-12-26 review below. Canonical prose v8 and archived v9 remain untouched. The missing October script remains unrecovered.
+
+## Author review — 2026-12-26
+
+Martha Vale is retained as the name of the senior executive, outside the Lazarus family. Todd and Aria are former partners who remain friends before the novel begins. The alternating Thursday scene remains an ordinary memory of their friendship; the later contamination-bridge encounter is still available to the narrative. Prometheus's anomalous output is a hallucination of the unfiltered model in ordinary engineering terms. Within the fictional Unholy Timeline, emergent intelligence and retrocausal interference are compatible readings of the same event. Keep the question, deletion, untouched Enter key and output exactly as staged. Neither the drawing nor the captions settle the source of the anomaly. See the [Book 1 creative decisions log](../Meta/Book1/creative-decisions-log.md) and [visual bible](eschaton-comics-visual-bible-v0.1.md).
+
+This revision records author direction for production. It remains a noncanonical adaptation; no new prose chapter, panel count change, character design, or final cover decision is approved by it.
